@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>My Task Manager</title>
+    </head>
+
+    <body>
+        <h1>Task Manager</h1>
+
+        <!-- Form new task -->
+         <form id="task-form">
+            <div>
+                <input type="text" id ="title-input" placeholder="Task title..." required /> 
+            </div>
+            <div>
+                <input type="text" id="description-input" placeholder="Description (optional)..." />
+            </div>
+            <button type="submit">Add Task</button>
+         </form>
+
+         <hr />
+
+        <!-- Button to trigger the script -->
+        <button id="load-btn">Load Tasks</button>
+
+        <!-- Container where tasks will appear -->
+        <ul id="task-list"></ul>
+        
+        <!-- Link separate javascript file-->
+        <script src="app.js"></script>
+    </body>
+</html>
