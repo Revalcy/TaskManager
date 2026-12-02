@@ -13,7 +13,7 @@ A simple RESTful Task Management API built with Java and Spring Boot. This proje
 
 ## Technologies Used
 
-- Java 11
+- Java 27
 - Spring Boot
 - Spring Web
 - Maven
